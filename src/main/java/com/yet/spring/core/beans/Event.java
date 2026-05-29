@@ -9,6 +9,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 public class Event {
 
     private static final AtomicInteger AUTO_ID = new AtomicInteger(0);
+    private EventType eventType;
 
     public static boolean isDay(int start, int end) {
         LocalTime time = LocalTime.now();
@@ -61,6 +62,10 @@ public class Event {
     public void setDateFormat(DateFormat dateFormat) {
         this.dateFormat = dateFormat;
     }
+
+    public EventType getEventType() { return eventType; }
+
+    public void setEventType(EventType eventType) { this.eventType = eventType; }
 
     @Override
     public String toString() {

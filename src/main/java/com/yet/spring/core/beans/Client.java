@@ -8,6 +8,8 @@ public class Client {
     
     private String greeting;
 
+    private String city;
+
     public Client(String id, String fullName) {
         super();
         this.id = id;
@@ -37,5 +39,9 @@ public class Client {
     public void setGreeting(String greeting) {
         this.greeting = greeting;
     }
+
+    public void setCity(String city) { this.city = city; }
+
+    public String getCity() { return city; }
 
 }
